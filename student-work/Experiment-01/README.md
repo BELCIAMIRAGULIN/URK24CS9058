@@ -1,17 +1,19 @@
-
 # Experiment 1: Git Essentials
 
 Course Code: 24CS2019
 Experiment Number: 01
 
 ## Aim
+
 To perform basic Git operations.
 
 ## Student Details
+
 Name: Belcia Miragulin
 Register Number: URK24CS9058
 
 ## Git Operations
+
 1. Git Configuration
 2. Repository Cloning
 3. Git Add
@@ -22,4 +24,18 @@ Register Number: URK24CS9058
 8. Merge
 
 ## Result
+
 Git operations were successfully performed.
+
+
+
+\## Feature Update
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
+
